@@ -109,7 +109,7 @@ const motivationBackup = [
     { q: "Done is better than perfect.", a: "Sheryl Sandberg" },
     { q: "Move fast and break things", a: "Mark Zuckerberg" },
     { q: "Code never lies, comments sometimes do.", a: "Ron Jeffries" },
-    { q: "Hi! You have found a secret egg!", a: "Giorgi Mtsituri" }
+    { q: "Hi! You have found a secret!", a: "Giorgi Mtsituri" }
 ];
 
 async function getQuote() {
